@@ -291,3 +291,12 @@ Name|Group|Profile|Enabled|Action|Override|Program|Local Address|Remote Address|
 SQL Server||Domain|Yes|Allow|No|Any|Any|Any|TCP|1433|Any|Any|Any|Any|Any|Any|
 
 Palomuurisäännön asetukset löytyvät: https://github.com/JereKoskinen/Kyberturva/blob/main/FirewallRuleSQLServer.txt
+
+##SQL Server protokollat
+Palvelimella on käytössä seuraavat protokollat:
+
+| Protocol Name |Status |
+Shared Memory |Enabled
+Named Pipes |Enabled
+TCP/IP |Enabled
+

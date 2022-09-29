@@ -273,5 +273,8 @@ SQLMAXMEMORY="2147483647"
 
 SQLMINMEMORY="0"
 
-##Palomuuri
+## SQL Server palvelutilit
+Tietokantapalvelimen keskitettyä hallintaa varten luotiin seuraavat tunnukset:
+
+## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQL server', joka sallii sisääntulevan liikenteen 'TCP' -porttiin '1433'

@@ -300,3 +300,10 @@ Shared Memory |Enabled
 Named Pipes |Enabled
 TCP/IP |Enabled
 
+Management Studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia:
+
+|Name |Order |Enabled|
+Shared Memory |1 |Enabled
+TCP/IP |2 |Enabled
+Named Pipes |3 |Enabled
+

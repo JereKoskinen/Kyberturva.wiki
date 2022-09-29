@@ -272,3 +272,6 @@ SQLMAXMEMORY="2147483647"
 ; Use SQLMINMEMORY to reserve a minimum amount of memory available to the SQL Server Memory Manager. 
 
 SQLMINMEMORY="0"
+
+##Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQL server', joka sallii sisääntulevan liikenteen 'TCP' -porttiin '1433'

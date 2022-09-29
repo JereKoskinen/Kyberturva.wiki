@@ -277,10 +277,16 @@ SQLMINMEMORY="0"
 Tietokantapalvelimen keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
 Name |	Type |	Description	
-DBAgent	        User		
-DBAnalysis	User		
-DBIntegration	User		
-DBServer	User		
+DBAgent	| User | Hallinta-agentti		
+DBAnalysis | User | SQL Analysis Service		
+DBIntegration |	User | 	SQL Intergration Services (SIS)	
+DBServer | User | SQL Server Database engine	
+
+Kaikkien palvelutunnusten salasana on 'Q2werty'	.
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQL server', joka sallii sisääntulevan liikenteen 'TCP' -porttiin '1433'
+
+Name|Group|Profile|Enabled|Action|Override|Program|Local Address|Remote Address|Protocol|Local Port|Remote Port|Authorized Users|Authorized Computers|Authorized Local Principals|Local User Owner|Application Package|
+|---||---||---||---||---||---||---||---||---||---||---|
+SQL Server||Domain|Yes|Allow|No|Any|Any|Any|TCP|1433|Any|Any|Any|Any|Any|Any|

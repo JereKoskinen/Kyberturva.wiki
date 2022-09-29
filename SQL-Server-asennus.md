@@ -290,4 +290,4 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQL server', j
 Name|Group|Profile|Enabled|Action|Override|Program|Local Address|Remote Address|Protocol|Local Port|Remote Port|Authorized Users|Authorized Computers|Authorized Local Principals|Local User Owner|Application Package|
 SQL Server||Domain|Yes|Allow|No|Any|Any|Any|TCP|1433|Any|Any|Any|Any|Any|Any|
 
-Palomuurisäännön asetukset löytyvät: 
+Palomuurisäännön asetukset löytyvät: https://github.com/JereKoskinen/Kyberturva/blob/main/FirewallRuleSQLServer.txt

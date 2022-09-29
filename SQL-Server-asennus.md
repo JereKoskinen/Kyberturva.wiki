@@ -276,5 +276,11 @@ SQLMINMEMORY="0"
 ## SQL Server palvelutilit
 Tietokantapalvelimen keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
+Name |	Type |	Description	
+DBAgent	        User		
+DBAnalysis	User		
+DBIntegration	User		
+DBServer	User		
+
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQL server', joka sallii sisääntulevan liikenteen 'TCP' -porttiin '1433'
